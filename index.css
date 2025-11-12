@@ -1,0 +1,668 @@
+.main{
+    
+    justify-content: space-around;
+     background: #0A192F;
+    padding: 20px;
+    align-items: center;
+    height: auto;
+}
+.head{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+.head a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.head a:hover{
+    text-decoration: underline;
+}
+ img{
+    width: 300px;
+    height:300px;
+    border-radius: 50%;
+    margin-left: 38%;
+    margin-top: 20px;
+}
+    h1{
+        color: white;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 50px;
+    }
+    h2{
+        color: white;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 40px;
+    }
+    /* Resume Download Button */
+/* Container to keep Resume + Social Icons in same row */
+.resume-social-container {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* spacing between resume & icons */
+    margin-top: 20px;
+    justify-content: center;
+}
+
+/* Resume Button (Previous CSS stays same) */
+.resume-btn {
+    display: inline-block;
+    background: #FFD700;
+    color: #0A192F;
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform .2s ease, background .3s ease;
+    border: 2px solid transparent;
+}
+
+.resume-btn:hover {
+    background: transparent;
+    color: #FFD700;
+    border: 2px solid #FFD700;
+    transform: scale(1.05);
+}
+
+/* Social Icons */
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a i {
+    font-size: 20px;
+    color: #FFD700;
+}
+
+.social-links a:hover {
+    transform: scale(1.15);
+    background: #FFD700;
+}
+
+.social-links a:hover i {
+    color: #0A192F;
+}
+
+
+ /* About Section  */
+
+/* ABOUT SECTION MAIN WRAPPER */
+.about {
+    padding: 80px 100px;
+    color: white;
+}
+
+/* Heading */
+.heading {
+    font-size: 40px;
+    color: white;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.heading span {
+    color: #FFD700;
+}
+
+/* Layout Container (Side by side) */
+.about-container {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+/* ABOUT IMAGE */
+.about-img img {
+    width: 330px;
+    border-radius: 12px;
+    border: 3px solid #FFD700;
+    margin-right: 150px;
+}
+
+/* RIGHT SIDE CONTENT */
+.about-content {
+    max-width: 650px;
+}
+
+/* GENERAL ABOUT TEXT */
+.about-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* ------------------- SEPARATE LAYOUTS --------------------- */
+
+/* Sub headings: Experience, Education */
+.sub-heading {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 12px;
+    color: #FFD700;
+}
+
+/* Card-like separation */
+.experience-box,
+.education-box {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border-left: 5px solid #FFD700;
+    backdrop-filter: blur(6px);
+    transition: transform 0.3s ease;
+}
+
+/* Hover animation */
+.experience-box:hover,
+.education-box:hover {
+    transform: translateX(6px);
+}
+
+/* Inside card */
+.experience-box ul {
+    margin-left: 22px;
+    line-height: 1.7;
+}
+
+.duration {
+    font-size: 14px;
+    color: #FFD700;
+    margin-bottom: 10px;
+}
+
+/* ---------------------- RESPONSIVE ------------------------ */
+@media (max-width: 768px) {
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        width: 260px;
+        margin-bottom: 25px;
+    }
+
+    .experience-box,
+    .education-box {
+        text-align: left;
+    }
+}
+
+/* skills sections */
+
+.skills {
+  padding: 80px 100px;
+  color: white;
+}
+
+.skills .heading {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.skills-box {
+  width: 45%;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-left: 5px solid #FFD700;
+  border-radius: 12px;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease;
+}
+
+.skills-box:hover {
+  transform: translateY(-8px);
+}
+
+.skills-box h2 {
+  font-size: 26px;
+  color: #FFD700;
+  margin-bottom: 10px;
+}
+
+.skills-box ul {
+  margin-left: 20px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills-container {
+    flex-direction: column;
+  }
+
+  .skills-box {
+    width: 100%;
+  }
+}
+
+/* ⭐ PROJECTS SECTION ⭐ */
+.projects {
+  padding: 80px 100px;
+  color: white;
+}
+
+.projects .heading {
+  font-size: 40px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.heading span {
+  color: #FFD700;
+}
+
+/* Projects layout (side-by-side cards) */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+/* Project card */
+.project-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #FFD700;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Card title */
+.project-card h2 {
+  font-size: 26px;
+  color: #FFD700;
+  margin-bottom: 10px;
+}
+
+/* Tech stack list */
+.project-card ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-card ul li {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* GitHub button */
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  background: #FFD700;
+  padding: 8px 18px;
+  color: #0A192F;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.project-card a:hover {
+  background: white;
+}
+
+/* ✅ Responsive: 1 column on mobile */
+@media (max-width: 768px) {
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ⭐ FREELANCING SECTION ⭐ */
+.freelancing {
+  padding: 80px 100px;
+  color: white;
+}
+
+.freelancing .heading {
+  font-size: 40px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.freelancing span {
+  color: #FFD700;
+}
+
+/* Layout */
+.freelance-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Card styling */
+.freelance-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #FFD700;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease;
+}
+
+.freelance-card:hover {
+  transform: translateY(-8px);
+}
+
+.freelance-card h2 {
+  color: #FFD700;
+  margin-bottom: 10px;
+}
+
+.freelance-card ul {
+  margin-left: 20px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .freelance-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .freelance-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* HIRE ME BUTTON (EMAIL + WHATSAPP) */
+.hire-me-btn-container {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Email button */
+.hire-btn {
+  background: #FFD700;
+  color: #0A192F;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* WhatsApp button */
+.whatsapp-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #25D366;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+/* Hover effects */
+.hire-btn:hover,
+.whatsapp-btn:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .hire-me-btn-container {
+    flex-direction: column;
+  }
+
+  .hire-btn,
+  .whatsapp-btn {
+    text-align: center;
+  }
+}
+
+/* ⭐ MENTORING SECTION ⭐ */
+.mentoring {
+  padding: 80px 100px;
+  color: white;
+}
+
+.mentoring .heading {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.mentoring span {
+  color: #FFD700;
+}
+
+/* Layout */
+.mentoring-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Mentoring cards */
+.mentoring-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 12px;
+  border-left: 5px solid #FFD700;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease;
+}
+
+.mentoring-card:hover {
+  transform: translateY(-8px);
+}
+
+.mentoring-card h2 {
+  font-size: 26px;
+  color: #FFD700;
+  margin-bottom: 10px;
+}
+
+.mentoring-card ul {
+  margin-left: 20px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* CTA button */
+.mentoring-btn-container {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.session-btn {
+  background: #FFD700;
+  color: #0A192F;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.session-btn:hover {
+  transform: scale(1.08);
+  background: white;
+}
+
+/* ✅ Responsive */
+@media (max-width: 850px) {
+  .mentoring-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .mentoring-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ⭐ CONTACT SECTION ⭐ */
+.contact {
+  padding: 80px 100px;
+  color: white;
+}
+
+.contact .heading {
+  font-size: 40px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact span {
+  color: #FFD700;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+}
+
+.contact-form textarea {
+  height: 150px;
+}
+
+.contact-btn {
+  background: #FFD700;
+  color: #0A192F;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  transform: scale(1.05);
+  background: white;
+}
+
+/* CONTACT RIGHT SIDE INFO */
+.contact-info h2 {
+  color: #FFD700;
+  margin-bottom: 10px;
+  font-size: 26px;
+}
+
+.contact-info p {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+/* ⭐ FOOTER ⭐ */
+.footer {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}
+
+.footer span {
+  color: #FFD700;
+}
+
+.footer-socials {
+  margin-top: 10px;
+}
+
+.footer-socials a {
+  margin: 0 8px;
+  color: #FFD700;
+  font-size: 24px;
+  transition: 0.3s ease;
+}
+
+.footer-socials a:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .contact-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .contact-form {
+    width: 100%;
+  }
+}
+
+
+
+

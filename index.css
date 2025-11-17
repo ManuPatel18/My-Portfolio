@@ -265,7 +265,7 @@
   }
 }
 
-/* ⭐ PROJECTS SECTION ⭐ */
+/*  PROJECTS SECTION  */
 .projects {
   padding: 80px 100px;
   color: white;
@@ -342,14 +342,14 @@
   background: white;
 }
 
-/* ✅ Responsive: 1 column on mobile */
+/*  Responsive: 1 column on mobile */
 @media (max-width: 768px) {
   .projects-container {
     grid-template-columns: 1fr;
   }
 }
 
-/* ⭐ FREELANCING SECTION ⭐ */
+/*  FREELANCING SECTION  */
 .freelancing {
   padding: 80px 100px;
   color: white;
@@ -465,7 +465,7 @@
   }
 }
 
-/* ⭐ MENTORING SECTION ⭐ */
+/*  MENTORING SECTION  */
 .mentoring {
   padding: 80px 100px;
   color: white;
@@ -537,7 +537,7 @@
   background: white;
 }
 
-/* ✅ Responsive */
+/*  Responsive */
 @media (max-width: 850px) {
   .mentoring-container {
     grid-template-columns: 1fr 1fr;
@@ -550,7 +550,7 @@
   }
 }
 
-/* ⭐ CONTACT SECTION ⭐ */
+/*  CONTACT SECTION  */
 .contact {
   padding: 80px 100px;
   color: white;
@@ -624,7 +624,7 @@
   font-size: 18px;
 }
 
-/* ⭐ FOOTER ⭐ */
+/*  FOOTER  */
 .footer {
   background: rgba(255, 255, 255, 0.1);
   color: white;
@@ -662,6 +662,147 @@
     width: 100%;
   }
 }
+
+
+
+/* Tablet View (max-width: 992px) */
+@media (max-width: 992px) {
+
+  .main img {
+    margin-left: 0;
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+    height: 250px;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .about, .skills, .projects, .freelancing, .mentoring, .contact {
+    padding: 60px 40px;
+  }
+}
+
+/* Mobile View (max-width: 600px) */
+@media (max-width: 600px) {
+
+  .head {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .head a {
+    font-size: 18px;
+  }
+
+  .main img {
+    width: 220px;
+    height: 220px;
+    margin: 15px auto;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .resume-social-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  /* About section */
+  .about-container {
+    padding: 0;
+  }
+
+  .about-img img {
+    margin: 0 auto;
+  }
+
+  /* Skills */
+  .skills-container {
+    flex-direction: column;
+  }
+
+  .skills-box {
+    width: 100%;
+  }
+
+  /* Projects */
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 18px;
+  }
+
+  /* Freelance */
+  .freelance-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* Mentoring */
+  .mentoring-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact */
+  .contact-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer {
+    font-size: 14px;
+  }
+
+  .footer-socials a {
+    font-size: 20px;
+  }
+}
+
+/* Very small screens (max-width: 420px) */
+@media (max-width: 420px) {
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .main img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .about, .skills, .projects, .freelancing, .mentoring, .contact {
+    padding: 40px 20px;
+  }
+
+  .hire-me-btn-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
 
 
 
